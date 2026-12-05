@@ -1,5 +1,11 @@
 # Billframe ⚡
 
+![LetsCookTech Open Source Team banner](docs/brand/team-banner.png)
+
+Create invoices and financial documents with a local-first Android and web app. See the [quickstart](#-quickstart), [project architecture](#%EF%B8%8F-architecture--project-structure), and [contribution guide](CONTRIBUTING.md).
+
+[Meet the team (MP4)](docs/brand/team-intro.mp4) · [Explore the studio](https://github.com/letscooktech-studio)
+
 > **The Local-First, Open-Source Invoice & Financial Document App for Android & Web**  
 > *Offline-capable, deterministic financial document generation with Bring-Your-Own-Key (BYOK) AI assistance.*
 
